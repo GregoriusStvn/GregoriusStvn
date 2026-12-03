@@ -272,3 +272,5 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 <img src="./assets/footer.svg?v=2" width="100%" alt="Footer Wave" />
 
 </div>
+
+<!-- profile-sync: init -->

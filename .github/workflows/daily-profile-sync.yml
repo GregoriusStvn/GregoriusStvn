@@ -1,0 +1,79 @@
+name: Daily Profile Sync
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (08:00 WIB)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-profile-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Update hidden profile sync marker
+        env:
+          GH_OWNER: ${{ github.repository_owner }}
+          RUN_NUM: ${{ github.run_number }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import urllib.request
+          from datetime import datetime, timedelta, timezone
+
+          owner = os.environ["GH_OWNER"]
+          run_num = os.environ["RUN_NUM"]
+          wib_now = datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%d")
+
+          repos_part = ""
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/users/{owner}",
+                  headers={"User-Agent": "daily-profile-sync"}
+              )
+              with urllib.request.urlopen(req, timeout=10) as resp:
+                  data = json.load(resp)
+                  if isinstance(data.get("public_repos"), int):
+                      repos_part = f" | repos: {data['public_repos']}"
+          except Exception:
+              pass
+
+          marker = f"<!-- profile-sync: {wib_now}{repos_part} | run: {run_num} -->"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          pattern = r"<!-- profile-sync:.*?-->"
+          if re.search(pattern, content):
+              updated = re.sub(pattern, marker, content, count=1)
+          else:
+              updated = content.rstrip() + "\n\n" + marker + "\n"
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          PY
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "Gregorius Steven"
+          git config user.email "gregoriussteven31@gmail.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily profile sync"
+            git push
+          else
+            echo "No changes to commit."
+          fi
