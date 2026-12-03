@@ -1,154 +1,182 @@
 <div align="center">
 
-<!-- Animated Gradient Header Banner -->
+<!-- Animated Backend Hero Banner -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="./assets/header.svg" width="100%" alt="Gregorius Steven Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Gregorius Steven — Software Engineer" />
 </a>
 
-<!-- Animated Typing SVG -->
+<!-- Animated Typing Tagline -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=840&lines=Building+Fast%2C+Local-First+Web+Apps+with+React+%26+TypeScript;Membangun+Aplikasi+Web+Modern+yang+Cepat%2C+Bersih+%26+Responsif;Accessible+UI+%E2%80%A2+Strict+TypeScript+%E2%80%A2+Clean+Architecture" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=860&lines=Software+Engineer+%E2%80%A2+Backend+Systems%2C+APIs+%26+Databases;Building+Reliable+Services+with+Go%2C+Python%2C+Laravel+%26+PostgreSQL;Informatics+Student+%40+Telkom+University+Bandung+%E2%80%A2+Open+to+Freelance" alt="Typing Animation" />
 </a>
 
 <br/>
 
-<!-- Status, Visitor Counter & Quick Links -->
-<a href="https://github.com/GregoriusStvn?tab=followers">
-  <img src="https://img.shields.io/github/followers/GregoriusStvn?label=Followers&style=for-the-badge&color=4F46E5&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub Followers" />
-</a>
-<a href="https://github.com/GregoriusStvn">
-  <img src="https://komarev.com/ghpvc/?username=GregoriusStvn&label=Profile+Views&style=for-the-badge&color=06B6D4&base=1" alt="Profile Views" />
-</a>
+<!-- Professional Quick Actions & Status -->
 <a href="mailto:gregoriussteven31@gmail.com">
-  <img src="https://img.shields.io/badge/Email-gregoriussteven31%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email Gregorius Steven" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Freelance-10B981?style=for-the-badge&labelColor=0B1120" alt="Open to Freelance" />
 </a>
-
-<br/><br/>
-
-<!-- Quick Navigation Bar -->
-<sub>
-  <a href="#about-me--tentang-saya">About / Tentang</a> &nbsp;•&nbsp;
-  <a href="#featured-projects--proyek-unggulan">Projects / Proyek</a> &nbsp;•&nbsp;
-  <a href="#tech-stack--teknologi">Tech Stack</a> &nbsp;•&nbsp;
-  <a href="#github-analytics--statistik-github">Analytics / Statistik</a> &nbsp;•&nbsp;
-  <a href="#contribution-snake">Contribution Snake</a> &nbsp;•&nbsp;
-  <a href="#connect--mari-terhubung">Connect / Kontak</a>
-</sub>
+<img src="https://img.shields.io/badge/Based_in-Bandung%2C_ID-3730A3?style=for-the-badge&labelColor=0B1120" alt="Bandung, Indonesia" />
+<a href="mailto:gregoriussteven31@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email Gregorius Steven" />
+</a>
+<a href="https://www.instagram.com/stvnthadon/">
+  <img src="https://img.shields.io/badge/Instagram-@stvnthadon-0891B2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1120" alt="Instagram" />
+</a>
 
 </div>
 
 ---
 
-## About Me / Tentang Saya
+## About Me
 
-> **EN:** Hi, I'm **Gregorius Steven** (`@GregoriusStvn`) — a developer focused on crafting fast, local-first web applications with **React 19**, **TypeScript**, **Vite**, and modern CSS. I care deeply about accessible UI, predictable state architecture, and tactile developer/user experiences that run cleanly without unnecessary bloat.
->
-> **ID:** Halo, saya **Gregorius Steven** (`@GregoriusStvn`) — seorang pengembang yang berfokus membangun aplikasi web *local-first* yang cepat menggunakan **React 19**, **TypeScript**, **Vite**, dan CSS modern. Saya mengutamakan antarmuka yang aksesibel, arsitektur *state* yang rapi, serta pengalaman pengguna yang responsif dan minim *bloat*.
+I'm **Gregorius Steven** (`@GregoriusStvn`), a **Software Engineer** based in **Bandung, Indonesia**, currently pursuing a Bachelor's degree in **Informatics at Telkom University**. My primary focus is **backend engineering** — designing clean APIs, structuring relational databases (**PostgreSQL** & **MySQL**), and building maintainable server-side systems with **Go**, **Python**, and **PHP (Laravel)**, backed by practical IT infrastructure experience and full-stack capability with **TypeScript** & **React**.
 
-<details>
-<summary><b>Explore Bilingual Profile & Engineering Focus / Buka Detail Profil & Prinsip Kerja</b></summary>
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Gregorius Steven Profile Terminal" />
+</div>
 
 <br/>
 
-| Language | Focus & Engineering Principles |
-| :--- | :--- |
-| **English** | • **Local-First & Zero-Friction:** Building tools that work immediately in the browser with client-side persistence and instant search/filtering.<br/>• **Clean Separation of Concerns:** Decoupling headless state/storage logic from presentational UI components.<br/>• **Quality & Polish:** Strict TypeScript (`tsc`), automated unit/component testing with **Vitest & Testing Library**, and high-contrast, responsive layouts. |
-| **Indonesia** | • **Local-First & Tanpa Hambatan:** Membangun aplikasi yang langsung berjalan di browser dengan penyimpanan sisi klien serta pencarian/filter instan.<br/>• **Pemisahan Logika yang Bersih:** Memisahkan logika *state/storage* dari komponen UI agar mudah dirawat dan diuji.<br/>• **Kualitas & Detail Visual:** Penulisan TypeScript ketat (`tsc`), pengujian otomatis dengan **Vitest & Testing Library**, serta tata letak responsif dengan kontras tinggi. |
+<details>
+<summary><b>🇮🇩 Baca Profil dalam Bahasa Indonesia</b></summary>
+
+<br/>
+
+Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer** yang berdomisili di **Bandung, Indonesia** dan saat ini menempuh studi **S1 Informatika di Telkom University**. Fokus utama saya adalah pengembangan **backend** — merancang API yang rapi, memodelkan basis data relasional (**PostgreSQL** & **MySQL**), serta membangun layanan server yang andal menggunakan **Go**, **Python**, dan **PHP (Laravel)**. Selain itu, saya juga memiliki pengalaman lapangan di infrastruktur TI serta kemampuan *web engineering* menggunakan **TypeScript** & **React**. Saat ini saya **terbuka untuk proyek freelance**.
 
 </details>
 
 ---
 
-## Featured Projects / Proyek Unggulan
+## Backend Architecture & Tech Stack
+
+<div align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="Animated Backend System Pipeline" />
+</div>
+
+<br/>
+
+<div align="center">
+
+**Backend, Languages & Databases**
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=go,py,php,laravel,ts,nodejs,postgres,mysql&perline=8" alt="Backend Languages and Databases" />
+</a>
+
+<br/><br/>
+
+**Frontend & Developer Tooling**
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,vitest,git,github,vscode&perline=7" alt="Frontend and Tooling" />
+</a>
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>Detailed Engineering Capabilities / Rincian Kemampuan Teknis</b></summary>
+
+<br/>
+
+| Domain | Stack & Core Competencies |
+| :--- | :--- |
+| **Backend & Languages** | **Go**, **Python**, **PHP (Laravel)**, **TypeScript / Node.js** — RESTful APIs, business logic architecture, modular services |
+| **Databases** | **PostgreSQL**, **MySQL** — Relational schema modeling, SQL querying, data integrity & persistence |
+| **IT Infrastructure** | Hardware & software maintenance, system troubleshooting, operational reliability |
+| **Web & Testing** | **React 19**, **Vite**, **Tailwind CSS**, **Vitest**, React Testing Library, Git & GitHub Actions |
+
+</details>
+
+---
+
+## Experience, Education & Certification
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 Experience</h3>
+      <p>
+        <b>Tech Support Intern</b><br/>
+        <i>BBPVP Bandung</i> · <code>Apr 2024 – May 2025</code>
+      </p>
+      <ul>
+        <li>Managed, maintained, and resolved IT infrastructure incidents across hardware and software systems.</li>
+        <li>Supported day-to-day operational uptime, workstation troubleshooting, and technical issue resolution.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Education</h3>
+      <p>
+        <b>Telkom University, Bandung</b><br/>
+        B.Sc. in Informatics (<i>S1 Informatika</i>) · <code>Present</code>
+      </p>
+      <p>
+        <b>SMKN 2 Bandung</b><br/>
+        Software Engineering (<i>Rekayasa Perangkat Lunak</i>)
+      </p>
+      <hr/>
+      <h3>📜 Certification</h3>
+      <p>
+        <b>Software Engineering Competency Certification</b><br/>
+        <i>Sertifikasi Kompetensi Keahlian RPL</i><br/>
+        Issued by <b>PT Multi Media Teknologi</b> · Predicate: <b>Competent (Kompeten)</b>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Selected Projects
+
+> *Dedicated backend service repositories (**Go**, **Laravel**, **PostgreSQL**) are currently in active development and will be published here soon. Below are selected public web & developer-tooling projects currently live on GitHub.*
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>📋 <a href="https://github.com/GregoriusStvn/kanflow">KanFlow</a></h3>
       <p>
-        <b>EN:</b> Fast, offline-first Kanban board built with React 19, TypeScript, Vite, and <code>@dnd-kit</code>.<br/>
-        <b>ID:</b> Papan Kanban <i>offline-first</i> yang cepat dengan React 19, TypeScript, Vite, dan <code>@dnd-kit</code>.
+        Interactive Kanban task management application featuring clean headless state/storage architecture, WIP limits, and accessible drag-and-drop workflows.
       </p>
       <p>
-        <a href="https://kanflow-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="KanFlow Live Demo" /></a>
+        <a href="https://kanflow-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-0B1120?style=flat-square&logo=vercel&logoColor=white" alt="KanFlow Live Demo" /></a>
         <a href="https://github.com/GregoriusStvn/kanflow"><img src="https://img.shields.io/badge/Source-GitHub-4F46E5?style=flat-square&logo=github&logoColor=white" alt="KanFlow Source" /></a>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
         <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/dnd--kit-Sortable-06B6D4?style=flat-square" alt="dnd-kit" />
-        <img src="https://img.shields.io/badge/Oxlint-Linted-6366F1?style=flat-square" alt="Oxlint" />
+        <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/GregoriusStvn/snipvault">SnipVault</a></h3>
       <p>
-        <b>EN:</b> Local-first developer code snippet & CLI command manager with instant <code>Ctrl/Cmd + K</code> search.<br/>
-        <b>ID:</b> Pengelola <i>snippet</i> kode & perintah CLI <i>local-first</i> dengan pencarian instan <code>Ctrl/Cmd + K</code>.
+        Developer code snippet &amp; CLI command manager with keyboard-driven <code>Ctrl/Cmd + K</code> search, tag filtering, inline validation, and Vitest test coverage.
       </p>
       <p>
-        <a href="https://GregoriusStvn.github.io/snipvault/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-0F172A?style=flat-square&logo=githubpages&logoColor=white" alt="SnipVault Live Demo" /></a>
+        <a href="https://GregoriusStvn.github.io/snipvault/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-0B1120?style=flat-square&logo=githubpages&logoColor=white" alt="SnipVault Live Demo" /></a>
         <a href="https://github.com/GregoriusStvn/snipvault"><img src="https://img.shields.io/badge/Source-GitHub-4F46E5?style=flat-square&logo=github&logoColor=white" alt="SnipVault Source" /></a>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
         <img src="https://img.shields.io/badge/Vitest-Tested-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-        <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       </p>
     </td>
   </tr>
 </table>
 
-<details>
-<summary><b>Project Technical Highlights / Sorotan Teknis Proyek</b></summary>
-
-<br/>
-
-- **KanFlow** (`React 19` · `TypeScript` · `@dnd-kit` · `OKLCH Design`)
-  - **EN:** Tactile paper-and-ink OKLCH workbench aesthetic, column & soft WIP limits, native `<dialog>` forms with 5-second delete undo, and headless state/storage separation.
-  - **ID:** Estetika *workbench* OKLCH yang bersih, manajemen kolom & batas WIP, form `<dialog>` natif dengan *undo* hapus 5 detik, serta pemisahan logika *state/storage*.
-- **SnipVault** (`React 19` · `Tailwind CSS v4` · `Vitest` · `Testing Library`)
-  - **EN:** High-contrast Linear/Raycast/Zed-inspired dark & light themes, full snippet CRUD with inline validation, `#tag` & language filtering, and automated test coverage via Vitest + jsdom.
-  - **ID:** Tema gelap & terang berkontras tinggi ala Linear/Raycast/Zed, CRUD *snippet* lengkap dengan validasi langsung, filter `#tag` & bahasa, serta pengujian otomatis menggunakan Vitest + jsdom.
-
-</details>
-
 ---
 
-## Tech Stack & Teknologi
+## GitHub Activity & Contribution Snake
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,html,css,nodejs,vitest,git,github,vscode&perline=11" alt="Tech Stack Icons" />
-</a>
-
-</div>
-
-<br/>
-
-<details>
-<summary><b>Interactive Stack Breakdown / Rincian Teknologi & Alat</b></summary>
-
-<br/>
-
-| Category / Kategori | Technologies / Teknologi |
-| :--- | :--- |
-| **Core Frontend** | TypeScript, React 19, HTML5, Modern CSS (OKLCH, Responsive Grid/Flexbox) |
-| **Styling & UI** | Tailwind CSS v4, `@dnd-kit`, `lucide-react`, Native `<dialog>` & Popover APIs |
-| **Build & Tooling** | Vite, Node.js, Oxlint, Git, GitHub Actions, GitHub Pages, Vercel |
-| **Testing & Quality** | Vitest, React Testing Library, User Event, `jsdom`, Strict `tsc` Typechecking |
-
-</details>
-
----
-
-## GitHub Analytics / Statistik GitHub
-
-<div align="center">
-
-<!-- Adaptive Profile Details Card (Dark & Light Mode) -->
+<!-- Adaptive GitHub Profile Summary Card -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GregoriusStvn&theme=tokyonight" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GregoriusStvn&theme=default" />
@@ -157,76 +185,48 @@
 
 <br/>
 
-<!-- Adaptive Stats & Language Distribution Cards -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GregoriusStvn&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GregoriusStvn&theme=default" />
-  <img height="185" alt="GitHub Stats Card" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GregoriusStvn&theme=tokyonight" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GregoriusStvn&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GregoriusStvn&theme=default" />
-  <img height="185" alt="Top Commit Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GregoriusStvn&theme=tokyonight" />
-</picture>
-
-<br/>
-
-<!-- GitHub Streak Stats with Gradient Indigo/Cyan Accent -->
+<!-- Adaptive GitHub Streak Stats -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GregoriusStvn&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=GregoriusStvn&theme=default&hide_border=true&ring=4F46E5&fire=06B6D4&currStreakLabel=4F46E5" />
   <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com?user=GregoriusStvn&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=06B6D4&currStreakLabel=38BDF8" />
 </picture>
 
+<br/><br/>
+
+<!-- Animated Contribution Snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
 </div>
 
 ---
 
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/GregoriusStvn/GregoriusStvn/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
-<details>
-<summary><b>How the Snake Animation Updates / Cara Kerja Animasi Snake</b></summary>
-
-<br/>
-
-- **EN:** Automatically regenerated daily at `00:00 UTC` (and on manual trigger) via [`.github/workflows/snake.yml`](.github/workflows/snake.yml) using `Platane/snk`, publishing both light and dark SVG variants to the `output` branch.
-- **ID:** Diperbarui otomatis setiap hari pukul `00:00 UTC` (atau lewat *manual trigger*) melalui [`.github/workflows/snake.yml`](.github/workflows/snake.yml) menggunakan `Platane/snk` ke branch `output` untuk mode terang dan gelap.
-
-</details>
-
----
-
-## Connect / Mari Terhubung
+## Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/GregoriusStvn">
-  <img src="https://img.shields.io/badge/GitHub-GregoriusStvn-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 <a href="mailto:gregoriussteven31@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's%20Talk-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-gregoriussteven31%40gmail.com-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email" />
 </a>
-<a href="https://kanflow-seven.vercel.app">
-  <img src="https://img.shields.io/badge/App-KanFlow-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="KanFlow" />
+<a href="https://www.instagram.com/stvnthadon/">
+  <img src="https://img.shields.io/badge/Instagram-@stvnthadon-0891B2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1120" alt="Instagram" />
 </a>
-<a href="https://GregoriusStvn.github.io/snipvault/">
-  <img src="https://img.shields.io/badge/App-SnipVault-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="SnipVault" />
+<a href="https://github.com/GregoriusStvn">
+  <img src="https://img.shields.io/badge/GitHub-GregoriusStvn-1E293B?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="GitHub" />
 </a>
 
 <br/><br/>
 
-<i>Open to collaborations, frontend architecture discussions, and building useful developer tools.</i><br/>
-<i>Terbuka untuk kolaborasi, diskusi arsitektur frontend, dan pengembangan tools yang bermanfaat.</i>
+<i>Open to freelance opportunities, backend engineering collaborations, and building impactful software.</i><br/>
+<i>Terbuka untuk proyek freelance, kolaborasi backend engineering, dan pengembangan perangkat lunak.</i>
 
-<!-- Animated Gradient Footer Banner -->
+<br/><br/>
+
+<!-- Animated Gradient Wave Footer -->
 <img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>

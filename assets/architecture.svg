@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" fill="none">
+  <defs>
+    <linearGradient id="centerBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <style>
+      .cardTitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        fill: #F8FAFC;
+      }
+      .cardSub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        fill: #94A3B8;
+      }
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 600;
+        fill: #38BDF8;
+        letter-spacing: 1px;
+      }
+      @keyframes streamRight {
+        0% { stroke-dashoffset: 48; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes streamLeft {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 48; }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      .flowFwd {
+        stroke-dasharray: 8 8;
+        animation: streamRight 1.1s linear infinite;
+      }
+      .flowBack {
+        stroke-dasharray: 6 10;
+        animation: streamLeft 1.4s linear infinite;
+      }
+      .glowCore { animation: softPulse 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="146" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Animated request/response pipelines -->
+  <line x1="252" y1="64" x2="328" y2="64" stroke="#1E293B" stroke-width="2" />
+  <line class="flowFwd" x1="252" y1="64" x2="328" y2="64" stroke="#38BDF8" stroke-width="2.2" />
+  <line x1="252" y1="84" x2="328" y2="84" stroke="#1E293B" stroke-width="2" />
+  <line class="flowBack" x1="252" y1="84" x2="328" y2="84" stroke="#818CF8" stroke-width="2" />
+
+  <line x1="572" y1="64" x2="648" y2="64" stroke="#1E293B" stroke-width="2" />
+  <line class="flowFwd" x1="572" y1="64" x2="648" y2="64" stroke="#22D3EE" stroke-width="2.2" />
+  <line x1="572" y1="84" x2="648" y2="84" stroke="#1E293B" stroke-width="2" />
+  <line class="flowBack" x1="572" y1="84" x2="648" y2="84" stroke="#34D399" stroke-width="2" />
+
+  <!-- Node 1: Client / Interface -->
+  <rect x="30" y="28" width="222" height="92" rx="12" fill="url(#bgCard)" stroke="#334155" stroke-width="1.2" />
+  <text x="141" y="54" text-anchor="middle" class="tag">INTERFACE &amp; CLIENTS</text>
+  <text x="141" y="79" text-anchor="middle" class="cardTitle">Web Apps &amp; REST APIs</text>
+  <text x="141" y="101" text-anchor="middle" class="cardSub">TypeScript · React · Vite</text>
+
+  <!-- Node 2: Core Backend Services -->
+  <rect class="glowCore" x="328" y="22" width="244" height="104" rx="13" fill="url(#bgCard)" stroke="url(#centerBorder)" stroke-width="2" />
+  <text x="450" y="50" text-anchor="middle" class="tag">CORE BACKEND FOCUS</text>
+  <text x="450" y="77" text-anchor="middle" class="cardTitle">Services &amp; Business Logic</text>
+  <text x="450" y="101" text-anchor="middle" class="cardSub">Go · Python · PHP · Laravel</text>
+
+  <!-- Node 3: Data Layer -->
+  <rect x="648" y="28" width="222" height="92" rx="12" fill="url(#bgCard)" stroke="#334155" stroke-width="1.2" />
+  <text x="759" y="54" text-anchor="middle" class="tag">DATA &amp; PERSISTENCE</text>
+  <text x="759" y="79" text-anchor="middle" class="cardTitle">Relational Databases</text>
+  <text x="759" y="101" text-anchor="middle" class="cardSub">PostgreSQL · MySQL</text>
+</svg>
