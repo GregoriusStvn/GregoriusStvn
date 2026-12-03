@@ -68,18 +68,18 @@
   <!-- Node 1: Client / Interface -->
   <rect x="30" y="28" width="222" height="92" rx="12" fill="url(#bgCard)" stroke="#334155" stroke-width="1.2" />
   <text x="141" y="54" text-anchor="middle" class="tag">INTERFACE &amp; CLIENTS</text>
-  <text x="141" y="79" text-anchor="middle" class="cardTitle">Web Apps &amp; REST APIs</text>
-  <text x="141" y="101" text-anchor="middle" class="cardSub">TypeScript · React · Vite</text>
+  <text x="141" y="79" text-anchor="middle" class="cardTitle">Web, PWA &amp; REST APIs</text>
+  <text x="141" y="101" text-anchor="middle" class="cardSub">Next.js · React · Android TWA</text>
 
   <!-- Node 2: Core Backend Services -->
   <rect class="glowCore" x="328" y="22" width="244" height="104" rx="13" fill="url(#bgCard)" stroke="url(#centerBorder)" stroke-width="2" />
   <text x="450" y="50" text-anchor="middle" class="tag">CORE BACKEND FOCUS</text>
   <text x="450" y="77" text-anchor="middle" class="cardTitle">Services &amp; Business Logic</text>
-  <text x="450" y="101" text-anchor="middle" class="cardSub">Go · Python · PHP · Laravel</text>
+  <text x="450" y="101" text-anchor="middle" class="cardSub">Go · Python · Laravel · Node.js</text>
 
   <!-- Node 3: Data Layer -->
   <rect x="648" y="28" width="222" height="92" rx="12" fill="url(#bgCard)" stroke="#334155" stroke-width="1.2" />
   <text x="759" y="54" text-anchor="middle" class="tag">DATA &amp; PERSISTENCE</text>
-  <text x="759" y="79" text-anchor="middle" class="cardTitle">Relational Databases</text>
-  <text x="759" y="101" text-anchor="middle" class="cardSub">PostgreSQL · MySQL</text>
+  <text x="759" y="79" text-anchor="middle" class="cardTitle">PostgreSQL &amp; MySQL</text>
+  <text x="759" y="101" text-anchor="middle" class="cardSub">PL/pgSQL · RLS · Atomic RPCs</text>
 </svg>

@@ -31,7 +31,7 @@
 I'm **Gregorius Steven** (`@GregoriusStvn`), a **Software Engineer** based in **Bandung, Indonesia**, currently pursuing a Bachelor's degree in **Informatics at Telkom University**. My primary focus is **backend engineering** — designing clean APIs, structuring relational databases (**PostgreSQL** & **MySQL**), and building maintainable server-side systems with **Go**, **Python**, and **PHP (Laravel)**, backed by practical IT infrastructure experience and full-stack capability with **TypeScript** & **React**.
 
 <div align="center">
-  <img src="./assets/terminal.svg?v=2" width="100%" alt="Gregorius Steven Profile Terminal" />
+  <img src="./assets/terminal.svg?v=3" width="100%" alt="Gregorius Steven Profile Terminal" />
 </div>
 
 <br/>
@@ -50,7 +50,7 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 ## Backend Architecture & Tech Stack
 
 <div align="center">
-  <img src="./assets/architecture.svg" width="100%" alt="Animated Backend System Pipeline" />
+  <img src="./assets/architecture.svg?v=2" width="100%" alt="Animated Backend System Pipeline" />
 </div>
 
 <br/>
@@ -60,7 +60,7 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 **Backend, Languages & Databases**
 <br/><br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=go,py,php,laravel,ts,nodejs,postgres,mysql&perline=8" alt="Backend Languages and Databases" />
+  <img src="https://skillicons.dev/icons?i=go,py,php,laravel,ts,nodejs,postgres,mysql,supabase&perline=9" alt="Backend Languages and Databases" />
 </a>
 
 <br/><br/>
@@ -68,7 +68,7 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 **Frontend & Developer Tooling**
 <br/><br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,vitest,git,github,vscode&perline=7" alt="Frontend and Tooling" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind,vitest,git,github,vscode&perline=8" alt="Frontend and Tooling" />
 </a>
 
 </div>
@@ -82,10 +82,10 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 
 | Domain | Stack & Core Competencies |
 | :--- | :--- |
-| **Backend & Languages** | **Go**, **Python**, **PHP (Laravel)**, **TypeScript / Node.js** — RESTful APIs, business logic architecture, modular services |
-| **Databases** | **PostgreSQL**, **MySQL** — Relational schema modeling, SQL querying, data integrity & persistence |
+| **Backend & Languages** | **Go**, **Python**, **PHP (Laravel)**, **TypeScript / Node.js** — RESTful APIs, Server Actions, business logic & modular services |
+| **Databases & Security** | **PostgreSQL (PL/pgSQL)**, **MySQL**, **Supabase** — Relational schema modeling, Row Level Security (RLS), atomic RPC transactions & `BIGINT` financial precision |
 | **IT Infrastructure** | Hardware & software maintenance, system troubleshooting, operational reliability |
-| **Web & Testing** | **React 19**, **Vite**, **Tailwind CSS**, **Vitest**, React Testing Library, Git & GitHub Actions |
+| **Web, Mobile & Testing** | **Next.js 16 (App Router)**, **React 19**, **Vite**, **Tailwind CSS v4**, **PWA / Android TWA**, **Vitest**, Git & GitHub Actions |
 
 </details>
 
@@ -129,9 +129,53 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 
 ---
 
-## Selected Projects
+## Featured Projects
 
-> *Dedicated backend service repositories (**Go**, **Laravel**, **PostgreSQL**) are currently in active development and will be published here soon. Below are selected public web & developer-tooling projects currently live on GitHub.*
+<!-- Flagship Full-Stack & Database Engineering Project -->
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>💸 <a href="https://github.com/GregoriusStvn/moneymind">MoneyMind</a> &nbsp;<sup><code>Flagship Project</code></sup></h3>
+      <p>
+        Multi-device personal finance tracker (<b>Web PWA + Android TWA APK</b>) featuring custom multi-wallets, cashflow analytics, monthly budgets, savings goals, debt/receivable tracking, and <b>CSV / Excel / PDF</b> reporting — engineered on <b>PostgreSQL (Supabase)</b> with strict database-level security and atomic balance mutations.
+      </p>
+      <p>
+        <a href="https://moneymind-ten-topaz.vercel.app"><img src="https://img.shields.io/badge/Web_App-Live_on_Vercel-0B1120?style=flat-square&logo=vercel&logoColor=white" alt="MoneyMind Web App" /></a>
+        <a href="https://github.com/GregoriusStvn/moneymind/releases/latest/download/MoneyMind.apk"><img src="https://img.shields.io/badge/Android_APK-v1.0.0-2563EB?style=flat-square&logo=android&logoColor=white" alt="Download MoneyMind APK" /></a>
+        <a href="https://github.com/GregoriusStvn/moneymind"><img src="https://img.shields.io/badge/Source-GitHub-4F46E5?style=flat-square&logo=github&logoColor=white" alt="MoneyMind Source" /></a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/PostgreSQL-PL%2FpgSQL_%2B_RLS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL PL/pgSQL + RLS" />
+        <img src="https://img.shields.io/badge/Supabase-Atomic_RPCs-15803D?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Atomic RPCs" />
+        <img src="https://img.shields.io/badge/Next.js-16_App_Router-18181B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+        <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🔍 MoneyMind Backend Architecture &amp; Dashboard Preview / Arsitektur &amp; Pratinjau</b></summary>
+
+<br/>
+
+- **Financial Precision (`BIGINT`):** Stores all Rupiah amounts as exact `BIGINT` integers in PostgreSQL to prevent floating-point rounding discrepancies.
+- **Database-Level Isolation (Row Level Security):** Enforces `auth.uid() = user_id` policies across `wallets`, `categories`, `transactions`, `budgets`, `savings_goals`, and `debts`.
+- **Atomic PostgreSQL RPCs:** Executes transaction CRUD, inter-wallet transfers, savings deposits, and debt repayments inside atomic database transactions so balances never drift.
+- **Cross-Platform Delivery:** Syncs across desktop web (PWA) and fullscreen Android app (TWA via `assetlinks.json`).
+
+<br/>
+
+<div align="center">
+  <a href="https://moneymind-ten-topaz.vercel.app">
+    <img src="https://raw.githubusercontent.com/GregoriusStvn/moneymind/main/docs/assets/dashboard-preview.png" width="94%" alt="MoneyMind Desktop Dashboard Preview" />
+  </a>
+</div>
+
+</details>
+
+<br/>
 
 <table>
   <tr>
