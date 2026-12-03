@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" fill="none">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="footerWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.18" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="900" height="120" rx="14" />
+    </clipPath>
+    <style>
+      .footerText {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        fill: #E0F2FE;
+        letter-spacing: 0.4px;
+      }
+      @keyframes drift {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(16px); }
+      }
+      .driftAnim {
+        animation: drift 9s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="900" height="120" fill="url(#footerGrad)" />
+    <g class="driftAnim">
+      <path d="M-20 42 C 180 80, 360 12, 560 48 C 720 76, 820 26, 940 44 L 940 0 L -20 0 Z" fill="url(#footerWave)" />
+    </g>
+    <text x="450" y="74" text-anchor="middle" class="footerText">Thanks for visiting!  •  Terima kasih sudah berkunjung!  •  @GregoriusStvn</text>
+  </g>
+</svg>

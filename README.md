@@ -2,12 +2,12 @@
 
 <!-- Animated Gradient Header Banner -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:4F46E5,100:06B6D4&height=210&section=header&text=Gregorius%20Steven&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20%26%20Product-Minded%20Developer%20%E2%80%A2%20Local-First%20Web%20Craft&descAlignY=58&descSize=15&animation=fadeIn" width="100%" alt="Gregorius Steven Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Gregorius Steven Banner" />
 </a>
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&lines=Building+Fast%2C+Local-First+Web+Apps+with+React+%26+TypeScript;Membangun+Aplikasi+Web+Modern+yang+Cepat%2C+Bersih+%26+Responsif;Crafted+with+Accessible+UI%2C+Strict+Types+%26+Clean+Architecture" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=840&lines=Building+Fast%2C+Local-First+Web+Apps+with+React+%26+TypeScript;Membangun+Aplikasi+Web+Modern+yang+Cepat%2C+Bersih+%26+Responsif;Accessible+UI+%E2%80%A2+Strict+TypeScript+%E2%80%A2+Clean+Architecture" alt="Typing Animation" />
 </a>
 
 <br/>
@@ -227,6 +227,6 @@
 <i>Terbuka untuk kolaborasi, diskusi arsitektur frontend, dan pengembangan tools yang bermanfaat.</i>
 
 <!-- Animated Gradient Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:4F46E5,100:0F172A&height=120&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>
