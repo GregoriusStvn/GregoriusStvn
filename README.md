@@ -31,7 +31,7 @@
 I'm **Gregorius Steven** (`@GregoriusStvn`), a **Software Engineer** based in **Bandung, Indonesia**, currently pursuing a Bachelor's degree in **Informatics at Telkom University**. My primary focus is **backend engineering** — designing clean APIs, structuring relational databases (**PostgreSQL** & **MySQL**), and building maintainable server-side systems with **Go**, **Python**, and **PHP (Laravel)**, backed by practical IT infrastructure experience and full-stack capability with **TypeScript** & **React**.
 
 <div align="center">
-  <img src="./assets/terminal.svg?v=3" width="100%" alt="Gregorius Steven Profile Terminal" />
+  <img src="./assets/terminal.svg?v=4" width="100%" alt="Gregorius Steven Profile Terminal" />
 </div>
 
 <br/>
@@ -99,7 +99,7 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
       <h3>💼 Experience</h3>
       <p>
         <b>Tech Support Intern</b><br/>
-        <i>BBPVP Bandung</i> · <code>Apr 2024 – May 2025</code>
+        <i>BBPVP Bandung</i> · <code>Apr 2025 – Sep 2025</code>
       </p>
       <ul>
         <li>Managed, maintained, and resolved IT infrastructure incidents across hardware and software systems.</li>

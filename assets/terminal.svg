@@ -77,7 +77,7 @@
         <tspan class="key">education:</tspan><tspan class="str">   "S1 Informatics — Telkom University, Bandung"</tspan>
       </text>
       <text x="26" y="207" class="l7">
-        <tspan class="key">experience:</tspan><tspan class="str">  "Tech Support Intern @ BBPVP Bandung (Apr 2024 – May 2025)"</tspan>
+        <tspan class="key">experience:</tspan><tspan class="str">  "Tech Support Intern @ BBPVP Bandung (Apr 2025 – Sep 2025)"</tspan>
       </text>
       <text x="26" y="236" class="l8">
         <tspan class="prompt">➜</tspan><tspan class="cmd">  status --check  </tspan><tspan class="val">→ </tspan><tspan fill="#34D399" font-weight="700">BUILDING SCALABLE BACKEND SYSTEMS</tspan>
