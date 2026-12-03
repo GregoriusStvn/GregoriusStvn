@@ -2,7 +2,7 @@
 
 <!-- Animated Backend Hero Banner -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="./assets/header.svg" width="100%" alt="Gregorius Steven — Software Engineer" />
+  <img src="./assets/header.svg?v=2" width="100%" alt="Gregorius Steven — Software Engineer" />
 </a>
 
 <!-- Animated Typing Tagline -->
@@ -31,7 +31,7 @@
 I'm **Gregorius Steven** (`@GregoriusStvn`), a **Software Engineer** based in **Bandung, Indonesia**, currently pursuing a Bachelor's degree in **Informatics at Telkom University**. My primary focus is **backend engineering** — designing clean APIs, structuring relational databases (**PostgreSQL** & **MySQL**), and building maintainable server-side systems with **Go**, **Python**, and **PHP (Laravel)**, backed by practical IT infrastructure experience and full-stack capability with **TypeScript** & **React**.
 
 <div align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Gregorius Steven Profile Terminal" />
+  <img src="./assets/terminal.svg?v=2" width="100%" alt="Gregorius Steven Profile Terminal" />
 </div>
 
 <br/>
@@ -225,6 +225,6 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 <br/><br/>
 
 <!-- Animated Gradient Wave Footer -->
-<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg?v=2" width="100%" alt="Footer Wave" />
 
 </div>
