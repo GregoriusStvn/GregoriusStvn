@@ -7,15 +7,13 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/GregoriusStvn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=860&lines=Software+Engineer+%E2%80%A2+Backend+Systems%2C+APIs+%26+Databases;Building+Reliable+Services+with+Go%2C+Python%2C+Laravel+%26+PostgreSQL;Informatics+Student+%40+Telkom+University+Bandung+%E2%80%A2+Open+to+Freelance" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=860&lines=Software+Engineer+%E2%80%A2+Backend+Systems%2C+APIs+%26+Databases;Building+Reliable+Services+with+Go%2C+Python%2C+Laravel+%26+PostgreSQL;Informatics+Student+%40+Telkom+University%2C+Bandung" alt="Typing Animation" />
 </a>
 
 <br/>
 
 <!-- Professional Quick Actions & Status -->
-<a href="mailto:gregoriussteven31@gmail.com">
-  <img src="https://img.shields.io/badge/Status-Open_to_Freelance-10B981?style=for-the-badge&labelColor=0B1120" alt="Open to Freelance" />
-</a>
+<img src="https://img.shields.io/badge/Focus-Backend_Engineering-06B6D4?style=for-the-badge&labelColor=0B1120" alt="Backend Engineering Focus" />
 <img src="https://img.shields.io/badge/Based_in-Bandung%2C_ID-3730A3?style=for-the-badge&labelColor=0B1120" alt="Bandung, Indonesia" />
 <a href="mailto:gregoriussteven31@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email Gregorius Steven" />
@@ -43,7 +41,7 @@ I'm **Gregorius Steven** (`@GregoriusStvn`), a **Software Engineer** based in **
 
 <br/>
 
-Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer** yang berdomisili di **Bandung, Indonesia** dan saat ini menempuh studi **S1 Informatika di Telkom University**. Fokus utama saya adalah pengembangan **backend** — merancang API yang rapi, memodelkan basis data relasional (**PostgreSQL** & **MySQL**), serta membangun layanan server yang andal menggunakan **Go**, **Python**, dan **PHP (Laravel)**. Selain itu, saya juga memiliki pengalaman lapangan di infrastruktur TI serta kemampuan *web engineering* menggunakan **TypeScript** & **React**. Saat ini saya **terbuka untuk proyek freelance**.
+Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer** yang berdomisili di **Bandung, Indonesia** dan saat ini menempuh studi **S1 Informatika di Telkom University**. Fokus utama saya adalah pengembangan **backend** — merancang API yang rapi, memodelkan basis data relasional (**PostgreSQL** & **MySQL**), serta membangun layanan server yang andal menggunakan **Go**, **Python**, dan **PHP (Laravel)**. Selain itu, saya juga memiliki pengalaman lapangan di infrastruktur TI serta kemampuan *web engineering* menggunakan **TypeScript** & **React**.
 
 </details>
 
@@ -221,8 +219,8 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 
 <br/><br/>
 
-<i>Open to freelance opportunities, backend engineering collaborations, and building impactful software.</i><br/>
-<i>Terbuka untuk proyek freelance, kolaborasi backend engineering, dan pengembangan perangkat lunak.</i>
+<i>Open to backend engineering collaborations, technical discussions, and building impactful software.</i><br/>
+<i>Terbuka untuk kolaborasi backend engineering, diskusi teknis, dan pengembangan perangkat lunak.</i>
 
 <br/><br/>
 

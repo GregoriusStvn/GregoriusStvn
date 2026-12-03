@@ -130,9 +130,9 @@
     </g>
 
     <!-- Status Pill -->
-    <rect x="278" y="34" width="344" height="26" rx="13" fill="#0B1120" fill-opacity="0.58" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
-    <circle class="dotPulse" cx="298" cy="47" r="4" fill="#34D399" />
-    <text x="458" y="51" text-anchor="middle" class="pillText">OPEN TO FREELANCE  •  BANDUNG, ID</text>
+    <rect x="282" y="34" width="336" height="26" rx="13" fill="#0B1120" fill-opacity="0.58" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+    <circle class="dotPulse" cx="302" cy="47" r="4" fill="#34D399" />
+    <text x="458" y="51" text-anchor="middle" class="pillText">SOFTWARE ENGINEER  •  BANDUNG, ID</text>
 
     <!-- Main Title & Role -->
     <text x="450" y="112" text-anchor="middle" class="title">Gregorius Steven</text>

@@ -34,6 +34,6 @@
     <g class="driftAnim">
       <path d="M-30 42 C 180 78, 360 12, 560 48 C 720 74, 820 24, 950 44 L 950 0 L -30 0 Z" fill="url(#footerWave)" />
     </g>
-    <text x="450" y="74" text-anchor="middle" class="footerText">Software Engineer  •  Bandung, Indonesia  •  Open to Freelance  •  @GregoriusStvn</text>
+    <text x="450" y="74" text-anchor="middle" class="footerText">Software Engineer  •  Bandung, Indonesia  •  @GregoriusStvn</text>
   </g>
 </svg>

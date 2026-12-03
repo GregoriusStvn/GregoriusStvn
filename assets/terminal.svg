@@ -65,7 +65,7 @@
         <tspan class="key">role:</tspan><tspan class="str">        "Software Engineer (Backend Focus)"</tspan>
       </text>
       <text x="26" y="115" class="l3">
-        <tspan class="key">location:</tspan><tspan class="str">    "Bandung, Indonesia"</tspan><tspan class="comment">  # Open to Freelance</tspan>
+        <tspan class="key">location:</tspan><tspan class="str">    "Bandung, Indonesia"</tspan>
       </text>
       <text x="26" y="138" class="l4">
         <tspan class="key">languages:</tspan><tspan class="val">   [</tspan><tspan class="str">"Go"</tspan><tspan class="val">, </tspan><tspan class="str">"Python"</tspan><tspan class="val">, </tspan><tspan class="str">"PHP"</tspan><tspan class="val">, </tspan><tspan class="str">"TypeScript"</tspan><tspan class="val">]</tspan>
@@ -80,9 +80,9 @@
         <tspan class="key">experience:</tspan><tspan class="str">  "Tech Support Intern @ BBPVP Bandung (Apr 2024 – May 2025)"</tspan>
       </text>
       <text x="26" y="236" class="l8">
-        <tspan class="prompt">➜</tspan><tspan class="cmd">  status --check  </tspan><tspan class="val">→ </tspan><tspan fill="#34D399" font-weight="700">READY FOR BACKEND &amp; FREELANCE PROJECTS</tspan>
+        <tspan class="prompt">➜</tspan><tspan class="cmd">  status --check  </tspan><tspan class="val">→ </tspan><tspan fill="#34D399" font-weight="700">BUILDING SCALABLE BACKEND SYSTEMS</tspan>
       </text>
-      <rect class="cursor l8" x="562" y="223" width="8.5" height="16" rx="1.5" fill="#38BDF8" />
+      <rect class="cursor l8" x="476" y="223" width="8.5" height="16" rx="1.5" fill="#38BDF8" />
     </g>
   </g>
   <rect x="1" y="1" width="898" height="260" rx="14" stroke="#30363D" stroke-width="1.2" />
