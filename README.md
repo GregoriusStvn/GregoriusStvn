@@ -177,6 +177,33 @@ Halo! Saya **Gregorius Steven** (`@GregoriusStvn`), seorang **Software Engineer*
 
 <br/>
 
+<!-- Data Engineering & Automation Project -->
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>🛰️ <a href="https://github.com/GregoriusStvn/indodata-pipeline">IndoData Pipeline</a> &nbsp;<sup><code>Data Engineering &amp; Automation</code></sup></h3>
+      <p>
+        Automated Indonesian public data ETL pipeline &amp; mini data warehouse ingesting live <b>BMKG earthquake feeds</b> and <b>daily IDR exchange rates</b> into a <b>Medallion + Star Schema</b> warehouse (<b>DuckDB</b> &amp; <b>PostgreSQL 16</b>) — featuring idempotent incremental loads, 7 automated data quality gates, SQL window-function views, a <b>FastAPI</b> analytics API, and scheduled daily GitHub Actions reporting.
+      </p>
+      <p>
+        <a href="https://github.com/GregoriusStvn/indodata-pipeline/blob/main/reports/DAILY_REPORT.md"><img src="https://img.shields.io/badge/Live_Report-Daily_Markdown-0B1120?style=flat-square&logo=markdown&logoColor=white" alt="IndoData Daily Report" /></a>
+        <a href="https://github.com/GregoriusStvn/indodata-pipeline/actions/workflows/ci.yml"><img src="https://github.com/GregoriusStvn/indodata-pipeline/actions/workflows/ci.yml/badge.svg" alt="IndoData CI Status" /></a>
+        <a href="https://github.com/GregoriusStvn/indodata-pipeline"><img src="https://img.shields.io/badge/Source-GitHub-4F46E5?style=flat-square&logo=github&logoColor=white" alt="IndoData Pipeline Source" /></a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+" />
+        <img src="https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 16" />
+        <img src="https://img.shields.io/badge/DuckDB-Star_Schema-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB Star Schema" />
+        <img src="https://img.shields.io/badge/FastAPI-Analytics_API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-Daily_ETL-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
