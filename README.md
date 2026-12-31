@@ -263,4 +263,4 @@ drwxr-xr-x  gregorius  dev-tool          snipvault/  -> React 19 Â· TypeScript Â
 
 </div>
 
-<!-- profile-sync: 2026-12-30 | repos: 5 | run: 28 -->
+<!-- profile-sync: 2026-12-31 | repos: 5 | run: 29 -->
